@@ -29,3 +29,4 @@ function Header({ favoritesCount }) {
 }
 
 export default Header;
+
